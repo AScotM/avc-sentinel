@@ -1,0 +1,4 @@
+type=AVC msg=audit(1797500000.123:42): avc: denied { read write } for pid=123 comm="httpd" name="index.php" ino=42 scontext=system_u:system_r:httpd_t:s0 tcontext=system_u:object_r:default_t:s0 tclass=file permissive=0
+type=SYSCALL msg=audit(1797500000.123:42): pid=123 comm="httpd" exe="/usr/sbin/httpd"
+type=PATH msg=audit(1797500000.123:42): name="/var/www/html/index.php"
+type=AVC msg=audit(1797500001.456:43): avc: denied { name_connect } for pid=456 comm="php-fpm" scontext=system_u:system_r:httpd_t:s0 tcontext=system_u:object_r:mysqld_port_t:s0 tclass=tcp_socket permissive=1
